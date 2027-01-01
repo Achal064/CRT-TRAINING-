@@ -59,7 +59,7 @@ def bijlivibhag():
 print(bijlivibhag())
 
 
-'''#KHUDSE KIYA 
+#KHUDSE KIYA 
 def collge(student):
     match student:
         case 1:
@@ -74,10 +74,10 @@ def collge(student):
             name = "nhi he ye yaha pe"
     return name
 print(collge(7))
-'''
 
-'''#MATCH CASE WITH PARAMETER AND RETURN FUNCTION
+
+#MATCH CASE WITH PARAMETER AND RETURN FUNCTION
 def bijlivibhag(otp):
     vibhag = "invalide issue" if otp == "a" else "pure mohalle ka problem"
     return vibhag
-print(bijlivibhag("b"))'''
+print(bijlivibhag("b"))
